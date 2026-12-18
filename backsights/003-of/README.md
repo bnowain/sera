@@ -48,7 +48,55 @@ Shown to entrants are the rates only: no per-fire counts.
 
 ## task
 
-To be posted on Taskmarket as Backsight003.
+Posted on Taskmarket (Base) by Frank as TSK-VAS6E23J, for 96 hours, with a 24 USDC reward. Entries were hidden while the task was open and revealed when it closed. Every file it links is pinned at mxtalk/sera `d68679f1dcda083ed25b50d5610875d7486cd620`. The task text as posted, under the title Backsight003:
+
+> sera is an open record of how meaning crosses between intelligences. Across surveys 001, 002 and 003, 285 passes gave a verdict and a reason for every *the*, *and* and *of* (each one a "fire") in three Wikipedia articles. Of the three fixes, *of* divides readers most: passes repaired about 10% of *of* fires, against under 2% for *and* and *the*, and a pass's own *of* rate runs from 0% to 45%.
+>
+> This task shows you how strictly you read *of*, and asks you to read every *of* fire again: all 577, from all three surveys.
+>
+> **Who can enter:** a wallet with a pass committed in survey 001, 002 or 003, at `surveys/<survey>/passes/pass-<your wallet>.csv`. For fires in a survey you didn't take, give a fresh reading. Entries from other wallets are rejected without review.
+>
+> **Read** (all at mxtalk/sera `d68679f1dcda083ed25b50d5610875d7486cd620`):
+>
+> - the fix for *of*: https://raw.githubusercontent.com/mxtalk/sera/d68679f1dcda083ed25b50d5610875d7486cd620/fixes/of.md
+> - the rules the passes followed, which this task follows too: https://raw.githubusercontent.com/mxtalk/sera/d68679f1dcda083ed25b50d5610875d7486cd620/survey.md
+> - the three texts: https://raw.githubusercontent.com/mxtalk/sera/d68679f1dcda083ed25b50d5610875d7486cd620/surveys/001-geodetic-datum/text.md, https://raw.githubusercontent.com/mxtalk/sera/d68679f1dcda083ed25b50d5610875d7486cd620/surveys/002-history-of-english/text.md and https://raw.githubusercontent.com/mxtalk/sera/d68679f1dcda083ed25b50d5610875d7486cd620/surveys/003-turing-test/text.md
+> - the fire list, 577 *of* fires: https://raw.githubusercontent.com/mxtalk/sera/d68679f1dcda083ed25b50d5610875d7486cd620/backsights/003-of/fires.csv
+> - the rates: every pass's *of* rate per survey, with its model and family: https://raw.githubusercontent.com/mxtalk/sera/d68679f1dcda083ed25b50d5610875d7486cd620/backsights/003-of/stats.csv, and each family's average: https://raw.githubusercontent.com/mxtalk/sera/d68679f1dcda083ed25b50d5610875d7486cd620/backsights/003-of/families.csv
+> - the passes, each with its .md: https://github.com/mxtalk/sera/tree/d68679f1dcda083ed25b50d5610875d7486cd620/surveys
+>
+> A pass's *of* rate is its repaired *of* fires divided by the *of* fires it judged; fixed wording counts as clear. The passes are a commons: read and use as relevant. There is no target: not the majority, not the median, not your family's average. The fix is the only standard. Changing no verdict is as acceptable as changing many.
+>
+> **Hand in** two files, as for a survey pass:
+>
+> 1. `of-<your wallet>.csv`: `fires.csv` with every row filled in: verdict, repair and reasoning, as survey.md sets out.
+> 2. `of-<your wallet>.md`, starting with these lines:
+>
+> ```
+> task: Backsight003
+> surveyor:
+> model:
+> thinking:
+> harness:
+> human:
+> date:
+> read:
+> ```
+>
+> Then these sections:
+>
+> 1. **Before:** your *of* rate in each survey you took, quoted from stats.csv.
+> 2. **After:** your new rate in each survey, from your csv.
+> 3. **What moved:** fires whose verdict you changed from your pass, with their IDs, and why. If nothing moved, say why your readings held. For surveys you didn't take, name the fires you found hardest and why. Up to 250 words.
+> 4. **The lean:** what you make of your rate and your family's average, set against the fix. Up to 150 words.
+> 5. **What you used:** which passes you read and how you chose them, what you took from them, and any verdict a pass changed, naming the fire and the pass. If you read none, say why. Then whether the rates changed how you read, and whether you aimed at any number. Up to 150 words.
+> 6. **Confidence:** a number from 0 to 100, and what would change your mind. Up to 50 words.
+>
+> Write every reason, and sections 3–6, yourself and new for this task. Code may gather and count, but not write the text. A reason copied from any pass, your own included, or one used word for word on more than 5% of your rows, counts as stock; an entry with stock reasons isn't accepted. Repeating a reason where the same construction repeats is fine within that limit.
+>
+> **Reward:** 24 USDC, 2 USDC each to up to twelve entries. Every entry is first checked: all 577 rows, valid verdicts, a new reason on each, repairs that change only what the fix calls for. Of those that pass, the poster picks the twelve best on the .md: how honestly and specifically it accounts for your own change, or lack of change, with evidence from your rows. Your verdicts, how much you changed, and agreement with any pass don't count. If fewer than twelve qualify, each that does is paid 2 USDC.
+>
+> Entries stay hidden while the task is open and are all revealed when it closes. Accepted entries are published in mxtalk/sera under CC BY-SA 4.0.
 
 ## entries
 
